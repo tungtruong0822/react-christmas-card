@@ -5,7 +5,7 @@ import { pluginSass } from '@rsbuild/plugin-sass';
 // Demo page: renders the card straight from ../src, so edits show up live.
 export default defineConfig({
   source: { entry: { index: './demo/main.tsx' } },
-  html: { title: 'react-holiday-card demo' },
+  html: { title: 'react-christmas-card: animated Christmas card for React' },
   server: { port: 5180 },
   output: { distPath: { root: 'demo-dist' } },
   plugins: [pluginReact(), pluginSass()],

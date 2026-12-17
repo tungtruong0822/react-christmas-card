@@ -1,9 +1,38 @@
 {
-  "name": "react-holiday-card",
+  "name": "react-christmas-card",
   "version": "0.1.0",
-  "description": "An animated Christmas & New Year greeting card for React: a corner envelope that opens into a card with snow, fireworks and optional music.",
+  "description": "Animated Christmas card for React: a festive envelope pops up in the corner and opens into a Merry Christmas & Happy New Year greeting with snow, fireworks, fairy lights and optional music. Zero dependencies, TypeScript, accessible.",
   "author": "Truong Van Tung",
   "license": "MIT",
+  "homepage": "https://github.com/tungtruong0822/react-christmas-card#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tungtruong0822/react-christmas-card.git"
+  },
+  "bugs": {
+    "url": "https://github.com/tungtruong0822/react-christmas-card/issues"
+  },
+  "keywords": [
+    "react",
+    "christmas",
+    "christmas-card",
+    "xmas",
+    "merry-christmas",
+    "new-year",
+    "happy-new-year",
+    "holiday",
+    "greeting-card",
+    "ecard",
+    "react-component",
+    "snow",
+    "snowfall",
+    "fireworks",
+    "festive",
+    "seasonal",
+    "animation",
+    "envelope",
+    "typescript"
+  ],
   "type": "module",
   "sideEffects": [
     "**/*.css"
@@ -21,15 +50,6 @@
   },
   "files": [
     "dist"
-  ],
-  "keywords": [
-    "react",
-    "christmas",
-    "new-year",
-    "holiday",
-    "greeting-card",
-    "xmas",
-    "animation"
   ],
   "scripts": {
     "build": "rslib build && node scripts/strip-style-imports.mjs",

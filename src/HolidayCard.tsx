@@ -79,7 +79,7 @@ export interface HolidayCardProps {
   position?: { right?: number | string; bottom?: number | string };
   /** Where the open card is rendered. Default document.body. */
   container?: Element | null;
-  /** Prefix of the browser-storage keys that remember the visit state and mute choice. */
+  /** Prefix of the browser-storage keys that remember the visit state and mute choice. Default 'react-christmas-card'. */
   storageKey?: string;
   onOpen?: () => void;
   onClose?: () => void;
@@ -99,7 +99,7 @@ const STAGE_TIMES: Array<[Stage, number]> = [
   [5, 2750],
 ];
 
-const FONT_LINK_ID = 'react-holiday-card-fonts';
+const FONT_LINK_ID = 'react-christmas-card-fonts';
 const FONT_HREF =
   'https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Great+Vibes&display=swap';
 
@@ -239,7 +239,7 @@ export function HolidayCard({
   loadFonts = true,
   position,
   container,
-  storageKey = 'react-holiday-card',
+  storageKey = 'react-christmas-card',
   onOpen,
   onClose,
 }: HolidayCardProps) {

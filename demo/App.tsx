@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
-import { HolidayCard, type HolidayPhase } from '../src';
+import { ChristmasCard, type HolidayPhase } from '../src';
 
-const STORAGE_KEY = 'react-holiday-card-demo';
+const STORAGE_KEY = 'react-christmas-card-demo';
 
 export function App() {
   const [name, setName] = useState('Jane Doe');
@@ -24,7 +24,7 @@ export function App() {
   return (
     <main className='demo'>
       <header>
-        <h1>react-holiday-card</h1>
+        <h1>react-christmas-card</h1>
         <p>
           An animated Christmas &amp; New Year card for React. Click the envelope in the bottom-right corner to open
           it.
@@ -68,17 +68,17 @@ export function App() {
         </button>
       </section>
 
-      <pre className='demo-code'>{`import { HolidayCard } from 'react-holiday-card';
-import 'react-holiday-card/style.css';
+      <pre className='demo-code'>{`import { ChristmasCard } from 'react-christmas-card';
+import 'react-christmas-card/style.css';
 
-<HolidayCard
+<ChristmasCard
   recipientName=${JSON.stringify(name)}
   signature=${JSON.stringify(signature)}${phase === 'auto' ? '' : `\n  phase="${phase}"`}${
     musicSrc ? `\n  music={{ src: '/your-song.mp3', startAt: ${startAt} }}` : ''
   }
 />`}</pre>
 
-      <HolidayCard
+      <ChristmasCard
         key={mountKey}
         recipientName={name}
         signature={signature}
