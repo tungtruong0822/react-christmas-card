@@ -29,7 +29,7 @@ Merry Christmas & Happy New Year card, with snow, fireworks and the visitor's na
   - It shows the Christmas card until 25 Dec, switches to a Happy New Year card on 26 Dec, and hides itself after 8 Jan.
   - The year is worked out automatically, so you never have to update it.
 - 🎶 **Optional music** that starts softly when the card opens and never autoplays on page load.
-- 🌍 **Translatable.** Every word can be replaced, including the screen-reader labels.
+- 🌍 **Fully customizable text.** Every word can be replaced, including the screen-reader labels, so it fits your brand or any language.
 - ♿ **Accessible.**
   - **Keyboard:** focus is kept inside the open card, Esc closes it, and focus returns to the envelope.
   - **Reduced motion:** visitors who turn animations off in their system settings get the card without them.
@@ -137,35 +137,39 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
 Pass several messages and one is picked at random each time the card opens. `{year}` becomes the New
 Year being greeted and `{lastYear}` the year that's ending. Both work in every text prop.
 
-### Translate it (Vietnamese example)
+### Change every word
+
+Every text on the card can be replaced: the corner label, the letter, the headlines, the inside quote,
+the messages and the screen-reader labels. Use the same props to match your brand's voice or to
+translate the card into any language.
 
 ```tsx
 <ChristmasCard
-  recipientName="Lan"
-  signature="Đội ngũ Acme"
+  recipientName="Jane"
+  signature="Your friends at Acme"
   labels={{
-    cornerNew: 'Bạn có một tấm thiệp',
-    cornerSeen: 'Đọc lại tấm thiệp',
-    openNewAria: 'Bạn có một tấm thiệp mừng. Mở thiệp',
-    openSeenAria: 'Mở lại tấm thiệp mừng',
-    hideAria: 'Ẩn tấm thiệp trong lượt truy cập này',
-    closeAria: 'Đóng thiệp',
-    muteAria: 'Tắt nhạc',
-    unmuteAria: 'Bật nhạc',
-    letter: 'Mùa lễ an lành',
-    salutation: (name) => `Thân gửi ${name},`,
+    cornerNew: 'A card for you',
+    cornerSeen: 'Open your card again',
+    openNewAria: 'There is a holiday card for you. Open it',
+    openSeenAria: 'Open your holiday card again',
+    hideAria: 'Hide the card for now',
+    closeAria: 'Close the card',
+    muteAria: 'Mute the music',
+    unmuteAria: 'Play the music',
+    letter: 'Happy Holidays',
+    salutation: (name) => `Hi ${name},`,
   }}
   copy={{
-    christmas: { headline: 'Giáng Sinh An Lành', subheadline: '& Chúc Mừng Năm Mới', coverCaption: 'An vui · Hạnh phúc' },
-    'new-year': { headline: 'Chúc Mừng Năm Mới', subheadline: 'vạn sự như ý', coverCaption: 'Chào {year}' },
+    christmas: { headline: 'Happy Holidays', subheadline: 'from all of us at Acme', coverCaption: 'Warm wishes' },
+    'new-year': { headline: 'Hello {year}', subheadline: 'here is to a bright new year', coverCaption: 'Cheers to {year}' },
   }}
-  insideQuote={['Chúc bạn một mùa lễ', 'ấm áp bên gia đình', 'và một năm mới rực rỡ.']}
+  insideQuote={['Thank you for a wonderful year.', 'We could not have done it', 'without you.']}
   messages={[
     {
-      id: 'vi',
-      salutation: 'Thân gửi bạn,',
-      lines: ['Cảm ơn bạn đã đồng hành cùng chúng tôi trong năm {lastYear}.', 'Chúc bạn và gia đình một năm {year} an khang, thịnh vượng.'],
-      closing: 'Thân mến,',
+      id: 'team',
+      salutation: 'Hi there,',
+      lines: ['Thank you for being part of our story in {lastYear}.', 'We wish you a restful break and a fantastic {year}.'],
+      closing: 'Cheers,',
     },
   ]}
 />
